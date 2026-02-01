@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+.form-container {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 12px 0 6px;
+  font-weight: 500;
+}
+
+.area,
+.location {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.switch-field {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.switch-field input {
+  display: none;
+}
+
+.switch-field label {
+  flex: 1;
+  text-align: center;
+  padding: 8px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.switch-field input:checked+label {
+  background: #00ffcc;
+  color: black;
+  font-weight: 600;
+}
+
+.submit {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #00ffcc;
+  color: black;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.submit:hover {
+  transform: scale(1.05);
+}
+
+.result {
+  margin-top: 15px;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 500;
+}
